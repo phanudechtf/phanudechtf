@@ -8,7 +8,6 @@ I turn paper and Excel processes into working systems — repair requests, asset
 
 - 💼 Full-stack Developer at an LED / solar street-light manufacturer (Bangkok), Sep 2025 – present, in a 5-dev team with PR review
 - 🎓 B.Sc. Computer Science, Kasetsart University Sriracha Campus
-- 🤖 Daily AI-assisted development with Claude Code, while owning code quality
 - 📍 Bangkok (Bang Khae) · open to on-site / hybrid / WFH
 
 ## 🔗 Links
