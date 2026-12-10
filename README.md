@@ -27,10 +27,10 @@ Company code lives in private repositories, so these are summaries — details a
 
 | Project | My part |
 |---|---|
-| **ERP — repair & maintenance** (web + Flutter app) | Maintenance history, asset registry, repair notifications; repair-request flow receive → approve → complete → inspect with server-driven permissions |
-| **IoT street-light platform** | Main frontend contributor + backend co-developer: real-time status, device control, map view with Deck.gl, 3-level RBAC, Excel import |
+| **ERP — repair & maintenance** (web + Flutter app, used by every department) | Maintenance history, asset registry, repair notifications; repair-request flow receive → approve → complete → inspect with server-driven permissions |
+| **IoT street-light platform** | Main frontend developer (real-time status, device control, Deck.gl map); implemented the backend RBAC APIs (users / roles / permissions) and the IoT-cloud sync with fault notifications |
 | **Company website & recruitment platform** | Built alone, UX/UI to full stack: 5-step application flow, automatic PDF resume, HR/admin dashboard |
-| **Customer satisfaction survey** | Survey forms with per-department result dashboards and export |
+| **Customer satisfaction survey** | Built alone (API + Next.js front): 4-section survey, per-department result dashboard and export |
 
 ## 📌 Public projects
 - **[Retail Ops Workspace](https://github.com/phanudechtf/retail-ops-workspace)** — internal workspace demo for a fictional fashion retail company (org chart, work orders, meeting scheduler with conflict prevention, branch map, warehouse 3D). All data is mock. [Live demo](https://retail-ops-workspace.vercel.app)
