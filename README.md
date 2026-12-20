@@ -28,7 +28,7 @@ Company code lives in private repositories, so these are summaries — details a
 |---|---|
 | **ERP — repair & maintenance** (web + Flutter app, used by every department) | Maintenance history, asset registry, repair notifications; repair-request flow receive → approve → complete → inspect with server-driven permissions |
 | **IoT street-light platform** | Main frontend developer (real-time status, device control, Deck.gl map); implemented the backend RBAC APIs (users / roles / permissions) and the IoT-cloud sync with fault notifications |
-| **Company website & recruitment platform** | Built alone, UX/UI to full stack: 5-step application flow, automatic PDF resume, HR/admin dashboard |
+| **Company website & recruitment platform** | Built alone, UX/UI to full stack: whole company website, responsive on desktop and mobile; 5-step application flow, automatic PDF resume, HR/admin dashboard |
 | **Customer satisfaction survey** | Built alone (API + Next.js front): 4-section survey, per-department result dashboard and export |
 
 ## 📌 Public projects
